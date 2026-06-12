@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .mySlide {
+            display: none;
+            width: 300px;
+        }
+    </style>
+    <div id="soThuTu"></div>
+    <div style="display: flex;">
+        <button onclick="nextSlide(-1)">Pre</button>
+        <div class="mySlide">
+            <img src="images/anh-1-23152660.jpg" alt="">
+        </div>
+        <div class="mySlide">
+            <img src="images/365659219_802728351315212_3723161577352748038_n.jpg" alt="">
+        </div>
+        <div class="mySlide">
+            <img src="images/screenshot_1691399296.png" alt="">
+        </div>
+    </div>
+    <button onclick="nextSlide(1)">Next</button>
+    <button onclick="autoSlide()">Auto</button>
+    <button onclick="stopSlide()">Stop</button>
+</body>
+<script src ="code.js"></script>
+</html>

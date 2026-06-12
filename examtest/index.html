@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .chuyenDong{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id = "soThuTu"></div>
+    <div style="display: flex;">
+        <div class="chuyenDong">
+            <img src="images/PhuQuoc.png" alt="">
+        </div>
+        <div class="chuyenDong">
+            <img src="images/screenshot_1691399296.png" alt="">
+        </div>
+        <div class="chuyenDong">
+            <img src="images/TPHCM.png" alt="">
+        </div>
+        <button onclick="tiepTuc(1)">Tiep</button>
+        <button onclick="tiepTuc(-1)">Sau</button>
+        <button onclick="autoSlide()">Auto</button>
+        <button onclick="stopSlide()">stopSlide</button>
+    </div>
+    <form action="">
+        Ho va ten<label for=""></label>
+        <input type="text" name ="name" id = "name" required><Br>
+        Email <label for=""></label>
+        <input type="email" name = "email" id = "email" required><Br>
+        SDT <label for=""></label>
+        <input type="number" id = "phone" name ="phone" required><br>
+        User <label for=""></label>
+        <input type="text" id ="Username" name = "Username" required><br>
+        Pass <label for=""></label>
+        <input type="password" id = "Password" name = "Password" required><br>
+        rePass <label for=""></label>
+        <input type="Password" id = "rePass" name = "rePass" required><Br>
+     <label for="">Ban duoc gioi thieu tu</label>
+        <input type="radio" id ="facebook" name = "knowUs">facebook<br>
+        <input type="radio" id ="friends" name = "knowUs">Ban be<Br>
+        <button type = "submit" onclick="thongTin()">Dang Ky</button>
+    </form>
+</body>
+<script src="code.js"></script>
+</html>

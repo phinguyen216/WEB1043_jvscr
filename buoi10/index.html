@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    span{
+        color:red;
+    }
+</style>
+<body>
+    <table>
+        <tr>
+            <td>
+                <label for="">Email: <span>*</span></label>
+                <td>
+                    <input type="text" id = "email"><br>
+                    <span class = "thongBao"></span>
+                </td>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label for="">Số Điện Thoại: <span>*</span></label>
+                <td>
+                    <input type="text" id = "phone"><br>
+                    <span class = "thongBao"></span>
+                </td>
+            </td>
+            <tr>
+                <td>
+                    <label for="">Giới Tính: <span>*</span></label>
+                    <td>
+                        <label for="">
+                            <input type = "radio" name = "gioiTinh" class = "gioiTinh" value ="Nam" checked >Nam<br>
+                        </label>
+                        <label for="">
+                            <input type = "radio" name = "gioiTinh" value ="Nữ" class ="gioiTinh" checked >Nữ<br>
+                        </label>
+                        <span class = "thongBao"></span>
+                    </td>
+                </td>
+            </tr>
+        </tr>
+    </table>
+    <button onclick="myNut()">Submit</button>
+</body>
+<script src="code.js"></script>
+</html>

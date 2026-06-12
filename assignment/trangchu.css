@@ -1,0 +1,126 @@
+#wrapper {
+    width: 980px;
+    margin: auto;
+    height: auto;
+}
+#header {
+    height: 120px;
+    background: white   ;
+}
+#header img {
+    width: 20%;
+}   
+#menu {
+    height: 50px;
+    background: #4ebdec;
+}
+nav ul  {
+    list-style-type: none;
+    margin: auto;
+    padding: auto;
+    display: flex;
+    line-height: 50px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding-right: 50px;
+    font-size: large;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#banner {
+  position: relative;
+  width: 100%;
+  height: 500px; 
+  overflow: hidden;
+}
+
+.banner-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.banner-img.active {
+  opacity: 1;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 5px;
+}
+footer {
+    background-color: #4ebdec;  
+    color: White;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    font-family: urw-din,Arial,sans-serif;
+    color: #00305b;
+    font-size: 40px;
+    position: relative;
+    font-weight: 300;
+}
+/* Thiết lập lưới 2 hàng */
+/* ... (các đoạn mã CSS trước đó) */
+
+/* Chia thành hai hàng */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.column {
+  width: 100%;
+  padding: 5px;
+  box-sizing: border-box;
+
+}
+
+.san-pham {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+.gia span {
+  color: #dc7913;
+  font-size: 20px;
+  font-weight: 700;
+}
+.ten {
+  font-size: 18px;
+    color: #2d2d2d;
+    font-weight: 700;
+    line-height: 26px;
+    font-family: urw-din,Arial,sans-serif;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+button {
+  background-color: #00305b;
+  color: white;
+  border: none;
+  padding: 7px 35px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}

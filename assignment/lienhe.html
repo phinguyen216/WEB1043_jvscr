@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="lienhe.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <img src="images/logo-bamboo-airways-inkythuatso-13-16-29-54.jpg" alt="">
+        </div>
+        <br>
+        <div id="menu">
+            <nav>
+            <ul>
+                <li><a href="trangchu.html">Trang Chủ</a></li>
+                <li><a href="">Vé Nội Địa</a></li>
+                <li><a href="">Tin Tức</a></li>
+                <li><a href="">Hướng Dẫn</a></li>
+                <li><a href="gioithieu.html">Check In Trực Tuyến</a></li>
+                <li><a href="lienhe.html">Liên Hệ</a></li>
+            </ul>
+            </nav>
+        </div>
+        <br>
+        <div id="banner">
+                  <img src="images/anh-1-23152660.jpg" alt="">
+            </div>
+            <div class="lien-he">
+                <h1>Liên hệ :</h1>
+                <br>
+                <form>
+                  <h2>Thông tin liên hệ :</h2>
+                  <br>
+                  <p>Hãy điền vào biểu mẫu dưới đây để liên hệ với chúng tôi:</p>
+                  <br> 
+                  <form action="/submit_form" method="post">
+                    <label for="name">Họ và Tên:</label></br>
+                    <input type="text" id="name" name="name" required></br>
+                    <label for="email">Email:</label></br>
+                    <input type="email" id="email" name="email" required></br>
+                    <br><label for="message">Nhập Nội Dung:</label></br>
+                    <textarea id="message" name="message" required rows = "5" cols = "50"></textarea><br><br>
+                    <button name = "gui" value="ok" onclick = "thanhcong()" > Gửi</button>      
+                     <script>  
+                    function thanhcong(){  
+                      alert("Gửi Thành Công Vui Lòng Đợi Phản Hồi");  
+                     }  
+                  </script>
+                </form>        
+               </div>
+            
+        </div>
+    </div>
+</body>
+</html>

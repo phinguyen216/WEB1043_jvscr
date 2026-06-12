@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slideshow</title>
+    <style>
+        .mySlide {
+            display: none;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="soThutu"></div>
+    <div style="display: flex;">
+        <div class="mySlide">
+            <img src="images/PhuQuoc.png" alt="">
+        </div>
+        <div class="mySlide">
+            <img src="images/screenshot_1691399296.png" alt="">
+        </div>
+        <div class="mySlide">
+            <img src="images/TPHCM.png" alt="">
+        </div>
+    </div>
+    <button onclick="nextSlide(1)">Next</button>
+    <button onclick="nextSlide(-1)">Previous</button>
+
+    <script src="code.js"></script>
+</body>
+</html>

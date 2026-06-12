@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt vé máy bay</title>
+    <link rel="stylesheet" href="gioithieu.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.18/dist/sweetalert2.all.min.js"></script>
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <img src="images/logo-bamboo-airways-inkythuatso-13-16-29-54.jpg" alt="">
+        </div>
+        <br>
+        <div id="menu">
+            <nav>
+            <ul>
+                <li><a href="trangchu.html">Trang Chủ</a></li>
+                <li><a href="">Vé Nội Địa</a></li>
+                <li><a href="">Tin Tức</a></li>
+                <li><a href="">Hướng Dẫn</a></li>
+                <li><a href="gioithieu.html">Check In Trực Tuyến</a></li>
+                <li><a href="lienhe.html">Liên Hệ</a></li>
+            </ul>
+            </nav>
+        </div>
+        <br>
+        <div id="content">
+            <div class="left">
+                  <img src="images/anh-1-23152660.jpg" alt="">
+            </div>
+            <div class="right">
+                <div>
+                    <form>
+                    <label for="name">Họ và Tên :</label><br>
+                    <input type="text" id="name" name="name" required><br>
+                    
+                    <label for="CMND">Chứng Minh Thư :</label><br>
+                    <input type="text" id="CMND" name="CMND" placeholder="bao gồm 12 số không có chữ" required><br>
+                    
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="tengmail@gmail.com" required><br>
+                    
+                    <label for="Sex">Giới Tính :</label><br>
+                    <label for="male">Nam Nữ</label>
+                    <input type="radio" id="female" name="gender" value="Nam">
+                    <input type="radio" id="Male" name="gender" value="Nữ">
+                    
+                    <label for="Phone">Số Điện Thoại : </label><br>
+                    <input type="text" id="Phone" name="Phone" required><br>
+                    
+                    <label for="SCB">Chọn Chuyến Bay :</label><br>
+                    <select id="payment_method" name="payment_method">
+                        <option value="Hà Nội ==> TPHCM"> Hà Nội ==> TPHCM</option>
+                        <option value="Hà Nội ==> Đà Nẵng">Hà Nội ==> Đà Nẵng</option>
+                    </select><br>
+                    
+                    <label for="birthdate">Ngày Sinh :</label><br>
+                    <input type="text" id="birthdate" name="birthdate" placeholder="MM / DD / YY" required><br>
+                    
+                    <label for="text">Hành Lý :</label><br>
+                    <input type="text" id="text" name="text" required><br>
+                    
+                    <label for="thanhtoan">Hình Thức Thanh Toán :</label><br>
+                    <select id="pay" name="pay">
+                        <option value="Tiền Mặt">Tiền mặt</option>
+                        <option value="Chuyển Khoản">Chuyển khoản</option>
+                    </select><br>
+                    
+                    <br>
+                    <button type="button" onclick="inthongTin()"> Đặt Vé</button>
+                    <button type="reset"> Reset</button>
+                </form>
+                <table id="ketqua" border="1">
+                    
+                </table>
+    <br>
+    <br>
+    <script src="code.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.18/dist/sweetalert2.all.min.js"></script>
+
+    <footer>
+        <p>Thông tin liên hệ: Số điện thoại: 02432333233 – Email:  info@bambooairways.com</p>
+    </footer>
+</body>
+</html>
